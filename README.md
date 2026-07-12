@@ -39,9 +39,6 @@ This repository contains a Power BI dashboard built using a Spotify dataset of ~
 
 ---
 
-## 📂 Repository Structure  
-
----
 
 ## 🎯 Insights Delivered  
 - Highlighted the **most-streamed tracks and artists** globally.  
